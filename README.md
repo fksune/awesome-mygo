@@ -40,6 +40,10 @@
 |---|---|
 | <img src="assets/pulse-overview-dark.jpg" width="400" alt="Pulse screenshot"> | <img src="assets/apigo-request-params-light.png" width="400" alt="APIGo screenshot"> |
 
+| [MyGuo](https://github.com/zcyoung2000/MyGuo) by [zcyoung2000](https://github.com/zcyoung2000) |  |
+|---|---|
+| <img src="assets/myguo.jpg" width="400" alt="MyGuo screenshot"> |  |
+
 For more apps visit [here](https://mygo.egoist.dev/showcase).
 
 ## Sponsor
